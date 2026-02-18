@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 25 npm run dev:*)",
+      "Bash(npx tsc:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(git -C \"C:/Users/HDD BANK/Desktop/faiza-beauty-saloon\" rev-parse --show-toplevel)",
+      "Bash(git init:*)",
+      "Bash(git -C . config user.name \"Faiza Faisal\")",
+      "Bash(git -C . config user.email \"faizafaisal786@github.com\")",
+      "Bash(git -C . config user.name)",
+      "Bash(git -C . config user.email)",
+      "Bash(git -C . add .)",
+      "Bash(git --git-dir=\"C:/Users/HDD BANK/Desktop/faiza-beauty-saloon/.git\" --work-tree=\"C:/Users/HDD BANK/Desktop/faiza-beauty-saloon\" add .)"
+    ]
+  }
+}
